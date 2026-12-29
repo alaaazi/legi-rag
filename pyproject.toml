@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "legi-rag"
+version = "1.0.0"
+description = "Recherche et réponses sourcées en droit français, à partir des données ouvertes de la DILA (Légifrance)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115",
+  "httpx>=0.27",
+  "langgraph>=1.0",
+  "lxml>=5.2",
+  "psycopg[binary]>=3.2",
+  "psycopg-pool>=3.2",
+  "pydantic>=2.8",
+  "pydantic-settings>=2.4",
+  "typer>=0.12",
+  "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+claude = ["anthropic>=0.40"]
+local-embeddings = ["huggingface-hub>=0.25", "numpy>=1.26", "onnxruntime>=1.20", "tokenizers>=0.20,<1"]
+observability = ["langfuse>=5.3"]
+
+[dependency-groups]
+dev = ["lxml-stubs", "mypy>=1.11", "pre-commit>=3.8", "pytest>=8", "pytest-cov>=5", "ruff>=0.6"]
+
+[project.scripts]
+legi-rag = "legi_rag.interfaces.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/legi_rag"]
+artifacts = ["src/legi_rag/interfaces/web"]  # page compilée, absente de git
+
+[tool.ruff]
+line-length = 115
+target-version = "py311"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4", "RET", "PTH", "S", "N", "RUF"]
+# RUF001-003 : le français utilise légitimement ’ – « »
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106", "S608"]
+"src/legi_rag/interfaces/cli.py" = ["B008"]
+
+[tool.mypy]
+strict = true
+packages = ["legi_rag", "evaluation"]
+mypy_path = ["src", "."]
+
+[[tool.mypy.overrides]]
+module = ["anthropic.*", "huggingface_hub.*", "langfuse.*", "onnxruntime.*", "tokenizers.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", ".", "tests"]
+addopts = "--strict-markers -ra"
+markers = ["integration: demande un Postgres avec pgvector (TEST_DATABASE_URL)"]
+
+[tool.coverage.run]
+source = ["legi_rag"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true

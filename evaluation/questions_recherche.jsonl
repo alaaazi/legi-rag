@@ -1,0 +1,85 @@
+{"question": "Je démissionne de mon CDI, quel préavis dois-je respecter ?", "text_id": "LEGITEXT000006072050", "articles": ["L1237-1"], "type": "courant", "jeu": "test"}
+{"question": "Combien de temps dure la période d'essai d'un cadre en CDI ?", "text_id": "LEGITEXT000006072050", "articles": ["L1221-19"], "type": "courant", "jeu": "reglage"}
+{"question": "Combien de jours de congés payés je gagne par mois ?", "text_id": "LEGITEXT000006072050", "articles": ["L3141-3"], "type": "courant", "jeu": "test"}
+{"question": "Mon chef m'humilie tous les jours, est-ce du harcèlement moral ?", "text_id": "LEGITEXT000006072050", "articles": ["L1152-1"], "type": "courant", "jeu": "reglage"}
+{"question": "Quelle est la durée légale du travail par semaine ?", "text_id": "LEGITEXT000006072050", "articles": ["L3121-27"], "type": "courant", "jeu": "test"}
+{"question": "Combien d'heures maximum peut-on travailler dans une journée ?", "text_id": "LEGITEXT000006072050", "articles": ["L3121-18"], "type": "courant", "jeu": "reglage"}
+{"question": "Combien d'heures de repos entre deux journées de travail ?", "text_id": "LEGITEXT000006072050", "articles": ["L3131-1"], "type": "courant", "jeu": "test"}
+{"question": "À partir de quelle ancienneté ai-je droit à une indemnité de licenciement ?", "text_id": "LEGITEXT000006072050", "articles": ["L1234-9"], "type": "courant", "jeu": "reglage"}
+{"question": "Combien de jours pour se rétracter d'une rupture conventionnelle ?", "text_id": "LEGITEXT000006072050", "articles": ["L1237-13"], "type": "courant", "jeu": "test"}
+{"question": "Mon employeur doit-il me convoquer à un entretien avant de me licencier ?", "text_id": "LEGITEXT000006072050", "articles": ["L1232-2"], "type": "courant", "jeu": "reglage"}
+{"question": "Combien de temps ai-je pour contester mon licenciement aux prud'hommes ?", "text_id": "LEGITEXT000006072050", "articles": ["L1471-1"], "type": "courant", "jeu": "test"}
+{"question": "Quel montant d'indemnité pour un licenciement sans cause réelle et sérieuse ?", "text_id": "LEGITEXT000006072050", "articles": ["L1235-3"], "type": "courant", "jeu": "reglage"}
+{"question": "Combien dure le congé paternité ?", "text_id": "LEGITEXT000006072050", "articles": ["L1225-35"], "type": "courant", "jeu": "test"}
+{"question": "Dans quels cas un employeur peut-il embaucher en CDD ?", "text_id": "LEGITEXT000006072050", "articles": ["L1242-2"], "type": "courant", "jeu": "reglage"}
+{"question": "Ai-je droit à une prime de précarité à la fin de mon CDD ?", "text_id": "LEGITEXT000006072050", "articles": ["L1243-8"], "type": "courant", "jeu": "test"}
+{"question": "Mon patron ne m'a pas déclaré, à quelle indemnité ai-je droit ?", "text_id": "LEGITEXT000006072050", "articles": ["L8223-1"], "type": "courant", "jeu": "reglage"}
+{"question": "Mon voisin a cassé ma clôture, doit-il payer ?", "text_id": "LEGITEXT000006070721", "articles": ["1240", "1241"], "type": "courant", "jeu": "test"}
+{"question": "Mon enfant a cassé la vitre du voisin, suis-je responsable ?", "text_id": "LEGITEXT000006070721", "articles": ["1242"], "type": "courant", "jeu": "reglage"}
+{"question": "Mon voisin fait du bruit toutes les nuits, que dit la loi ?", "text_id": "LEGITEXT000006070721", "articles": ["1253"], "type": "courant", "jeu": "test"}
+{"question": "La voiture d'occasion que j'ai achetée avait un défaut caché, que faire ?", "text_id": "LEGITEXT000006070721", "articles": ["1641", "1644"], "type": "courant", "jeu": "reglage"}
+{"question": "Quel délai pour agir en cas de vice caché ?", "text_id": "LEGITEXT000006070721", "articles": ["1648"], "type": "courant", "jeu": "test"}
+{"question": "Au bout de combien d'années une dette entre particuliers est-elle prescrite ?", "text_id": "LEGITEXT000006070721", "articles": ["2224"], "type": "courant", "jeu": "reglage"}
+{"question": "Mon mari me trompe, puis-je demander le divorce pour faute ?", "text_id": "LEGITEXT000006070721", "articles": ["242"], "type": "courant", "jeu": "test"}
+{"question": "Puis-je déshériter mes enfants ?", "text_id": "LEGITEXT000006070721", "articles": ["912", "913"], "type": "courant", "jeu": "reglage"}
+{"question": "À quel âge peut-on se marier ?", "text_id": "LEGITEXT000006070721", "articles": ["144"], "type": "courant", "jeu": "test"}
+{"question": "Comment écrire un testament à la main valable ?", "text_id": "LEGITEXT000006070721", "articles": ["970"], "type": "courant", "jeu": "reglage"}
+{"question": "Quelqu'un a publié des photos de ma vie privée", "text_id": "LEGITEXT000006070721", "articles": ["9"], "type": "courant", "jeu": "test"}
+{"question": "Qui paie pour l'éducation des enfants après une séparation ?", "text_id": "LEGITEXT000006070721", "articles": ["371-2", "373-2-2"], "type": "courant", "jeu": "reglage"}
+{"question": "Je veux vendre la maison héritée avec mon frère qui refuse, suis-je obligé de rester en indivision ?", "text_id": "LEGITEXT000006070721", "articles": ["815"], "type": "courant", "jeu": "test"}
+{"question": "Le contrat peut-il être annulé à cause d'un événement imprévisible comme une tempête ?", "text_id": "LEGITEXT000006070721", "articles": ["1218"], "type": "courant", "jeu": "reglage"}
+{"question": "Comment mettre fin à un PACS ?", "text_id": "LEGITEXT000006070721", "articles": ["515-7"], "type": "courant", "jeu": "test"}
+{"question": "Des fissures apparaissent 5 ans après la construction de ma maison, le constructeur est-il responsable ?", "text_id": "LEGITEXT000006070721", "articles": ["1792", "1792-4-1"], "type": "courant", "jeu": "reglage"}
+{"question": "Mon propriétaire peut-il garder le dépôt de garantie ?", "text_id": "JORFTEXT000000509310", "articles": ["22"], "type": "courant", "jeu": "test"}
+{"question": "Quel préavis pour quitter un logement loué vide ?", "text_id": "JORFTEXT000000509310", "articles": ["15", "12"], "type": "courant", "jeu": "reglage"}
+{"question": "Piéton blessé par une voiture, peut-on lui reprocher sa faute ?", "text_id": "JORFTEXT000000693454", "articles": ["3"], "type": "courant", "jeu": "test"}
+{"question": "Quel est le délai pour faire appel d'un jugement en matière contentieuse ?", "text_id": "LEGITEXT000006070716", "articles": ["538"], "type": "metier", "jeu": "reglage"}
+{"question": "Délai d'opposition ou d'appel contre une ordonnance de référé", "text_id": "LEGITEXT000006070716", "articles": ["490"], "type": "metier", "jeu": "test"}
+{"question": "Sur quel fondement condamner la partie perdante aux frais irrépétibles ?", "text_id": "LEGITEXT000006070716", "articles": ["700"], "type": "metier", "jeu": "reglage"}
+{"question": "Qui supporte la charge des dépens ?", "text_id": "LEGITEXT000006070716", "articles": ["696"], "type": "metier", "jeu": "test"}
+{"question": "Quelles mentions doit contenir un jugement à peine de nullité ?", "text_id": "LEGITEXT000006070716", "articles": ["454", "455", "458"], "type": "metier", "jeu": "reglage"}
+{"question": "Le jugement doit-il exposer les prétentions des parties et être motivé ?", "text_id": "LEGITEXT000006070716", "articles": ["455"], "type": "metier", "jeu": "test"}
+{"question": "Comment rectifier une erreur matérielle dans un jugement ?", "text_id": "LEGITEXT000006070716", "articles": ["462"], "type": "metier", "jeu": "reglage"}
+{"question": "Compléter un jugement qui a omis de statuer sur un chef de demande", "text_id": "LEGITEXT000006070716", "articles": ["463"], "type": "metier", "jeu": "test"}
+{"question": "Le juge peut-il relever d'office un moyen de droit sans inviter les parties à s'expliquer ?", "text_id": "LEGITEXT000006070716", "articles": ["16"], "type": "metier", "jeu": "reglage"}
+{"question": "Mesure d'instruction in futurum avant tout procès", "text_id": "LEGITEXT000006070716", "articles": ["145"], "type": "metier", "jeu": "test"}
+{"question": "Que se passe-t-il si le défendeur ne comparaît pas ?", "text_id": "LEGITEXT000006070716", "articles": ["472"], "type": "metier", "jeu": "reglage"}
+{"question": "Délai de signification d'un jugement réputé contradictoire avant qu'il soit non avenu", "text_id": "LEGITEXT000006070716", "articles": ["478"], "type": "metier", "jeu": "test"}
+{"question": "Au bout de combien de temps l'instance est-elle périmée ?", "text_id": "LEGITEXT000006070716", "articles": ["386"], "type": "metier", "jeu": "reglage"}
+{"question": "Exécution provisoire de droit des décisions de première instance", "text_id": "LEGITEXT000006070716", "articles": ["514"], "type": "metier", "jeu": "test"}
+{"question": "Délai du pourvoi en cassation en matière civile", "text_id": "LEGITEXT000006070716", "articles": ["612"], "type": "metier", "jeu": "reglage"}
+{"question": "Délai de l'appelant pour conclure à la cour d'appel", "text_id": "LEGITEXT000006070716", "articles": ["908"], "type": "metier", "jeu": "test"}
+{"question": "Sort des prétentions qui ne figurent pas dans le dispositif des conclusions d'appel", "text_id": "LEGITEXT000006070716", "articles": ["954"], "type": "metier", "jeu": "reglage"}
+{"question": "Quels sont les titres exécutoires permettant une exécution forcée ?", "text_id": "LEGITEXT000025024948", "articles": ["L111-3"], "type": "metier", "jeu": "test"}
+{"question": "Pendant combien de temps peut-on poursuivre l'exécution d'un jugement ?", "text_id": "LEGITEXT000025024948", "articles": ["L111-4"], "type": "metier", "jeu": "reglage"}
+{"question": "Le juge peut-il assortir sa décision d'une astreinte même d'office ?", "text_id": "LEGITEXT000025024948", "articles": ["L131-1"], "type": "metier", "jeu": "test"}
+{"question": "Délai avant expulsion après le commandement de quitter les lieux", "text_id": "LEGITEXT000025024948", "articles": ["L412-1"], "type": "metier", "jeu": "reglage"}
+{"question": "Compétence du juge de l'exécution", "text_id": "LEGITEXT000006071164", "articles": ["L213-6"], "type": "metier", "jeu": "test"}
+{"question": "Peut-on réutiliser l'identité des magistrats et des greffiers pour analyser leurs pratiques ?", "text_id": "LEGITEXT000006071164", "articles": ["L111-13"], "type": "metier", "jeu": "reglage"}
+{"question": "Responsabilité de l'État pour fonctionnement défectueux du service public de la justice", "text_id": "LEGITEXT000006071164", "articles": ["L141-1"], "type": "metier", "jeu": "test"}
+{"question": "Conditions de la légitime défense", "text_id": "LEGITEXT000006070719", "articles": ["122-5"], "type": "metier", "jeu": "reglage"}
+{"question": "Irresponsabilité pénale pour trouble psychique ayant aboli le discernement", "text_id": "LEGITEXT000006070719", "articles": ["122-1"], "type": "metier", "jeu": "test"}
+{"question": "Définition et peine du vol simple", "text_id": "LEGITEXT000006070719", "articles": ["311-1", "311-3"], "type": "metier", "jeu": "reglage"}
+{"question": "Éléments constitutifs de l'escroquerie", "text_id": "LEGITEXT000006070719", "articles": ["313-1"], "type": "metier", "jeu": "test"}
+{"question": "Principe de personnalisation des peines", "text_id": "LEGITEXT000006070719", "articles": ["132-1"], "type": "metier", "jeu": "reglage"}
+{"question": "Durée de la garde à vue et prolongation", "text_id": "LEGITEXT000006071154", "articles": ["63"], "type": "metier", "jeu": "test"}
+{"question": "Droits notifiés à une personne placée en garde à vue", "text_id": "LEGITEXT000006071154", "articles": ["63-1"], "type": "metier", "jeu": "reglage"}
+{"question": "Délai d'appel d'un jugement correctionnel", "text_id": "LEGITEXT000006071154", "articles": ["498"], "type": "metier", "jeu": "test"}
+{"question": "Critères du placement en détention provisoire", "text_id": "LEGITEXT000006071154", "articles": ["144"], "type": "metier", "jeu": "reglage"}
+{"question": "Prescription de l'action publique des délits", "text_id": "LEGITEXT000006071154", "articles": ["8"], "type": "metier", "jeu": "test"}
+{"question": "Présomption de non discernement du mineur de moins de treize ans", "text_id": "LEGITEXT000039086952", "articles": ["L11-1"], "type": "metier", "jeu": "reglage"}
+{"question": "Conditions de ressources pour l'aide juridictionnelle", "text_id": "JORFTEXT000000537611", "articles": ["4"], "type": "metier", "jeu": "test"}
+{"question": "clause pénale manifestement excessive", "text_id": "LEGITEXT000006070721", "articles": ["1231-5"], "type": "mots-cles", "jeu": "reglage"}
+{"question": "tierce opposition délai", "text_id": "LEGITEXT000006070716", "articles": ["586"], "type": "mots-cles", "jeu": "test"}
+{"question": "caducité assignation", "text_id": "LEGITEXT000006070716", "articles": ["754", "406", "407"], "type": "mots-cles", "jeu": "reglage"}
+{"question": "travail dissimulé dissimulation d'emploi salarié", "text_id": "LEGITEXT000006072050", "articles": ["L8221-5"], "type": "mots-cles", "jeu": "test"}
+{"question": "dommages et intérêts procédure abusive amende civile", "text_id": "LEGITEXT000006070716", "articles": ["32-1"], "type": "mots-cles", "jeu": "reglage"}
+{"question": "intérêts moratoires mise en demeure", "text_id": "LEGITEXT000006070721", "articles": ["1231-6"], "type": "mots-cles", "jeu": "test"}
+{"question": "Que dit l'article L. 1152-1 ?", "text_id": "LEGITEXT000006072050", "articles": ["L1152-1"], "type": "reference", "jeu": "reglage"}
+{"question": "Que dit l'article 1240 du code civil ?", "text_id": "LEGITEXT000006070721", "articles": ["1240"], "type": "reference", "jeu": "test"}
+{"question": "article 9 du code civil", "text_id": "LEGITEXT000006070721", "articles": ["9"], "type": "reference", "jeu": "reglage"}
+{"question": "article 9 du code de procédure civile", "text_id": "LEGITEXT000006070716", "articles": ["9"], "type": "reference", "jeu": "test"}
+{"question": "art. 144 du CPP", "text_id": "LEGITEXT000006071154", "articles": ["144"], "type": "reference", "jeu": "reglage"}
+{"question": "Que prévoit l'article 144 du code civil ?", "text_id": "LEGITEXT000006070721", "articles": ["144"], "type": "reference", "jeu": "test"}
+{"question": "L. 213-6 COJ", "text_id": "LEGITEXT000006071164", "articles": ["L213-6"], "type": "reference", "jeu": "reglage"}
+{"question": "article 1er de la loi du 5 juillet 1985", "text_id": "JORFTEXT000000693454", "articles": ["1", "1er"], "type": "reference", "jeu": "test"}

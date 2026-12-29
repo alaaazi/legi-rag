@@ -1,0 +1,34 @@
+name: Mise à jour quotidienne depuis la DILA
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # vers 6 h ou 7 h à Paris
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Inactif tant que la variable de dépôt MISE_A_JOUR_ACTIVE ne vaut pas « true »
+    if: vars.MISE_A_JOUR_ACTIVE == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: production
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with: { python-version: "3.12" }
+      - run: pip install uv==0.14.0
+      - run: uv sync --locked --no-dev --extra local-embeddings
+      - run: uv run --no-sync legi-rag ingest update --fonds legi --fonds cass --depuis 2018-01-01
+        env: # les secrets ne sont visibles que de cette étape
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+          EMBEDDER: ${{ vars.EMBEDDER }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}

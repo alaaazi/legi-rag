@@ -1,0 +1,10 @@
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!src
+!supabase
+!frontend
+**/node_modules
+src/legi_rag/interfaces/web
+**/__pycache__

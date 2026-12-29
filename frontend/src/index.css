@@ -1,0 +1,54 @@
+/* Le registre de greffe : toile verte, papier blanc, étiquette rouge. Les polices sont servies par l'application. */
+@import "tailwindcss";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+@import "@fontsource/spectral/latin-400.css";
+@import "@fontsource/spectral/latin-400-italic.css";
+@import "@fontsource/spectral/latin-600.css";
+
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-cloth: #17382f;
+  --color-cloth-soft: #24513f;
+  --color-cloth-pale: #dfeae4;
+  --color-desk: #eef2ef;
+  --color-ink: #15211c;
+  --color-soft: #51615a;
+  --color-rule: #cfd8d2;
+  --color-label: #a92f1b;
+  --color-label-pale: #fbe9e4;
+  --color-ochre: #7d5200;
+  --color-ochre-pale: #f8efd9;
+
+  --font-sans: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  --font-serif: "Spectral", Cambria, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-desk font-sans text-ink antialiased;
+  }
+  button,
+  label,
+  summary,
+  select {
+    @apply cursor-pointer;
+  }
+  :disabled {
+    @apply cursor-not-allowed;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-cloth-soft;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-semibold text-balance;
+  }
+}
+
+@media print {
+  body {
+    background: none;
+  }
+}

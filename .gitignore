@@ -1,0 +1,16 @@
+.env
+data/
+.local/
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+*.tar.gz
+*.part
+node_modules/
+src/legi_rag/interfaces/web/

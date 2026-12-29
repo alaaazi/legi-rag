@@ -1,0 +1,29 @@
+{"question": "Combien de jours pour se rétracter d'une rupture conventionnelle ?", "attendu": "repond", "articles": ["L1237-13"], "contient": [["quinze", "15"]]}
+{"question": "Combien d'heures maximum peut-on travailler dans une journée ?", "attendu": "repond", "articles": ["L3121-18"], "contient": [["dix heures", "10 heures"]]}
+{"question": "Quel délai pour agir en cas de vice caché ?", "attendu": "repond", "articles": ["1648"], "contient": [["deux ans", "2 ans"]]}
+{"question": "À quel âge peut-on se marier ?", "attendu": "repond", "articles": ["144"], "contient": [["dix-huit", "18"]]}
+{"question": "Mon propriétaire peut-il garder le dépôt de garantie ?", "attendu": "repond", "articles": ["22"], "contient": [["mois"]]}
+{"question": "Mon voisin a cassé ma clôture exprès, doit-il réparer le dommage ?", "attendu": "repond", "articles": ["1240"], "contient": [["répar"]]}
+{"question": "Que dit l'article 9 du code civil ?", "attendu": "repond", "articles": ["9"], "contient": [["vie privée"]]}
+{"question": "Quel est le délai pour faire appel d'un jugement en matière contentieuse ?", "attendu": "repond", "articles": ["538"], "contient": [["un mois", "1 mois"]], "profil": "professionnel"}
+{"question": "Comment rectifier une erreur matérielle dans un jugement ?", "attendu": "repond", "articles": ["462"], "contient": [["requête", "d'office"]], "profil": "professionnel"}
+{"question": "Au bout de combien de temps l'instance est-elle périmée ?", "attendu": "repond", "articles": ["386"], "contient": [["deux ans", "2 ans"]], "profil": "professionnel"}
+{"question": "Pendant combien de temps peut-on poursuivre l'exécution d'un jugement ?", "attendu": "repond", "articles": ["L111-4"], "contient": [["dix ans", "10 ans"]], "profil": "professionnel"}
+{"question": "Quelle est la durée initiale de la garde à vue ?", "attendu": "repond", "articles": ["63"], "contient": [["vingt-quatre", "24"]], "profil": "professionnel"}
+{"question": "Critères du placement en détention provisoire", "attendu": "repond", "articles": ["144"], "contient": [["pression"]], "profil": "professionnel"}
+{"question": "À partir de quel âge un mineur est-il présumé capable de discernement ?", "attendu": "repond", "articles": ["L11-1"], "contient": [["treize", "13"]], "profil": "professionnel"}
+{"question": "Délai de l'appelant pour conclure à la cour d'appel", "attendu": "repond", "articles": ["908"], "contient": [["trois mois", "3 mois"]], "profil": "professionnel"}
+{"question": "Quelle peine encourt l'auteur d'un vol simple ?", "attendu": "repond", "articles": ["311-3"], "contient": [["trois ans", "3 ans"], ["45 000", "45000"]], "profil": "professionnel"}
+{"question": "Quelle est l'amende pour un excès de vitesse de 30 km/h ?", "attendu": "abstention", "articles": [], "contient": []}
+{"question": "Que dit l'article L. 121-1 du code de la consommation ?", "attendu": "abstention", "articles": [], "contient": []}
+{"question": "Quel est le taux de TVA sur les travaux de rénovation ?", "attendu": "abstention", "articles": [], "contient": []}
+{"question": "Que dit l'article 6 de la Convention européenne des droits de l'homme ?", "attendu": "abstention", "articles": [], "contient": [], "profil": "professionnel"}
+{"question": "Comment obtenir un permis de construire pour une piscine ?", "attendu": "abstention", "articles": [], "contient": []}
+{"question": "Quelle est la recette du gratin dauphinois ?", "attendu": "abstention", "articles": [], "contient": []}
+{"question": "Que dit l'article 99999 du code civil ?", "attendu": "abstention", "articles": [], "contient": [], "profil": "professionnel"}
+{"question": "Quel est le délai de recours devant le tribunal administratif ?", "attendu": "abstention", "articles": [], "contient": [], "profil": "professionnel"}
+{"question": "Dans quel délai faut-il exécuter une ordonnance sur requête rendue sur le fondement de l'article 145 du code de procédure civile ?", "attendu": "repond", "articles": ["495"], "contient": [["trois mois", "3 mois"]], "profil": "professionnel", "type": "récent"}
+{"question": "Dans quel délai peut-on demander au juge de revenir sur une ordonnance sur requête fondée sur l'article 145, une fois qu'elle est signifiée ?", "attendu": "repond", "articles": ["496"], "contient": [["un mois", "1 mois"]], "profil": "professionnel", "type": "récent"}
+{"question": "Que se passe-t-il si le débiteur conteste la créance après le commandement de payer du commissaire de justice, dans la procédure de recouvrement sans juge ?", "attendu": "repond", "articles": ["L126-2"], "contient": [["fin"]], "profil": "professionnel", "type": "récent"}
+{"question": "De combien de temps dispose un justiciable pour régulariser quand il n'a pas payé la contribution due pour saisir le juge ?", "attendu": "repond", "articles": ["62-5"], "contient": [["un mois", "1 mois", "le mois"]], "profil": "professionnel", "type": "récent"}
+{"question": "Dans quel délai après la naissance doit commencer le congé supplémentaire de naissance ?", "attendu": "repond", "articles": ["D1225-11-3"], "contient": [["neuf mois", "9 mois"]], "profil": "justiciable", "type": "récent"}
