@@ -257,8 +257,8 @@ function Attempted({ attempt, question, panel, titled = false }: {
             {reply.statut === "repondu" && copy && (
               <div className="mt-8 grid justify-items-start gap-4 border-t border-rule pt-4 text-[0.9375rem] text-soft">
                 <p className="max-w-[70ch]">
-                  Le programme a contrôlé que les articles, durées, montants et longues citations figurent dans les sources ou
-                  dans votre question. Il ne contrôle ni les dates, ni les calculs, ni le raisonnement : lisez les sources.
+                  Le programme a contrôlé que les articles, dates, durées, montants et longues citations figurent dans les sources
+                  ou dans votre question. Il ne calcule pas les délais et ne contrôle pas le raisonnement : lisez les sources.
                 </p>
                 <CopyButton text={copy}>Copier la réponse et ses sources</CopyButton>
               </div>

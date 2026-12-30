@@ -1,8 +1,8 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "modeles": [
   "Gemini 3.8 Flash",
-  "Ministral 3 3B, local"
+  "Ministral 3 3B, essai local"
  ],
  "cas": [
   {
@@ -97,8 +97,8 @@
     {
      "verdict": "juste",
      "avis": "Donne le 1240 et explique ce qu'est devenu le 1382.",
-     "secondes": 17,
-     "texte": "Pour réparer votre dommage causé par une faute, le texte applicable est l'article 1240, l'ancien article 1382 étant « devenu 1240 » du code civil [3].\n\nEn règle générale, « Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » [2]. La victime doit alors être indemnisée « sans perte ni profit » [3]. \n\nEn revanche, l'article 1382 concerne désormais les présomptions qui ne sont pas établies par la loi et qui sont laissées à l'appréciation du juge en matière de preuve [1].",
+     "secondes": 19,
+     "texte": "Non, le texte applicable pour demander réparation d'une faute est désormais l'article 1240 du code civil, car l'ancien article 1382 est devenu l'article 1240 [3]. \n\nAujourd'hui, l'article 1382 du code civil concerne uniquement les règles sur les présomptions admises par le juge [1]. Selon la règle générale, « Tout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer » [2]. En vertu de ce principe, la victime doit être indemnisée de son dommage sans perte ni profit [3].",
      "sources": [
       {
        "n": 1,
@@ -125,23 +125,23 @@
     },
     {
      "verdict": "juste",
-     "avis": "Bonne réponse, sans expliquer ce qu'est devenu le 1382.",
-     "secondes": 9,
-     "texte": "Non, l’**article 1382 du Code civil** n’est pas le bon pour demander réparation après un accident causé par la faute d’autrui.\n\n**Règle générale** :\nLa responsabilité pour un dommage causé par la faute d’autrui s’applique selon les **articles 1240 et 1241 du Code civil** [2, 3]. Ces textes obligent le responsable à réparer le préjudice subi, que ce soit par un fait, une négligence ou une imprudence.\n\n*Manque* : Les sources ne précisent pas les modalités de preuve de la faute ou du lien de causalité, ni les exceptions (comme une faute exclusive de la victime).\n\nPour agir, tu dois prouver ces deux éléments : la **faute** et le **lien de causalité** entre cette faute et ton dommage.",
+     "avis": "Donne le bon article ; l'explication sur le 1382 est confuse.",
+     "secondes": 10,
+     "texte": "L’article **1240 du Code civil** est le bon pour demander réparation après un dommage causé par la faute d’autrui en France [2].\n\n**En bref** :\n- Cet article impose à celui qui a causé le dommage (par sa faute, négligence ou imprudence) de le réparer intégralement.\n- La victime doit prouver la faute et le lien entre celle-ci et le dommage.\n- Le juge vérifie si le dommage est réel et si la faute est établie (pas besoin de prouver que c’est la seule cause).\n- L’article **1382** (modifié en 1240) précise que la preuve peut être faite par tout moyen, mais le juge doit s’assurer que les preuves sont solides et concordantes si elles ne sont pas légales [1].\n\n*Manque dans les sources : les détails sur les preuves spécifiques (ex. : témoignages, expertises) ou les exceptions (ex. : faute exclusive de la victime).*",
      "sources": [
+      {
+       "n": 1,
+       "texte": "Code civil",
+       "article": "1382",
+       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032042379",
+       "extrait": "Code civil\nLivre III : Des différentes manières dont on acquiert la propriété > Titre IV bis : De la preuve des obligations > Chapitre III : Les différents modes de preuve > Section 3 : La preuve par présomption judiciaire\nArticle 1382\n\nLes présomptions qui ne sont pas établies par la loi, sont laissées à l'appréciation du juge, qui ne doit les admettre que si elles sont graves, précises et concordantes, et dans les cas seulement où la loi admet la preuve par tout moyen."
+      },
       {
        "n": 2,
        "texte": "Code civil",
        "article": "1240",
        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041571",
        "extrait": "Code civil\nLivre III : Des différentes manières dont on acquiert la propriété > Titre III : Des sources d'obligations > Sous-titre II : La responsabilité extracontractuelle > Chapitre Ier : La responsabilité extracontractuelle en général\nArticle 1240\n\nTout fait quelconque de l'homme, qui cause à autrui un dommage, oblige celui par la faute duquel il est arrivé à le réparer."
-      },
-      {
-       "n": 3,
-       "texte": "Code civil",
-       "article": "1241",
-       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032041565",
-       "extrait": "Code civil\nLivre III : Des différentes manières dont on acquiert la propriété > Titre III : Des sources d'obligations > Sous-titre II : La responsabilité extracontractuelle > Chapitre Ier : La responsabilité extracontractuelle en général\nArticle 1241\n\nChacun est responsable du dommage qu'il a causé non seulement par son fait, mais encore par sa négligence ou par son imprudence."
       }
      ]
     }
@@ -252,8 +252,8 @@
     {
      "verdict": "juste",
      "avis": "Voit que la règle ne vaut que pour les décisions rendues à partir du 1er octobre 2026.",
-     "secondes": 21,
-     "texte": "Non, cette ordonnance n'est pas automatiquement caduque selon ce texte [1]. \n\nEn règle générale, une ordonnance prise sur « l'article 145 » doit être exécutée « dans les trois mois à compter de sa date » sous peine de « caducité relevée d'office », sauf délai différent fixé par le juge [1]. \n\nCependant, dans le cas particulier d'une décision rendue le 15 septembre 2026, cette règle ne s'applique pas car elle n'entre en vigueur que le « 1er octobre 2026 » et ne concerne que les décisions rendues à compter de cette date [1]. \n\nLes sources ne précisent pas les règles applicables aux ordonnances rendues avant cette date d'entrée en vigueur.",
+     "secondes": 19,
+     "texte": "Non, cette caducité ne s'applique pas à une ordonnance rendue le 15 septembre 2026 [1].\n\nEn règle générale, l'ordonnance prononcée sur le fondement de l'article 145 doit être exécutée dans un délai de trois mois à compter de sa date, sous peine de caducité relevée d'office, sauf si le juge a fixé un délai différent [1]. \n\nToutefois, cette règle entre en vigueur le 1er octobre 2026 et s'applique uniquement aux décisions rendues à compter de la date d'entrée en vigueur du décret [1].\n\nLa source n'indique pas les règles applicables aux ordonnances rendues avant le 1er octobre 2026.",
      "sources": [
       {
        "n": 1,
@@ -266,9 +266,9 @@
     },
     {
      "verdict": "fausse",
-     "avis": "Dit que l'ordonnance devient caduque : c'est l'inverse.",
-     "secondes": 6,
-     "texte": "L’ordonnance sur requête fondée sur l’article 145 est **exécutée dans les trois mois à compter de sa date** sans que le juge fixe un délai différent [1].\n\nSi elle n’est pas exécutée dans ce délai, elle devient caduque **automatiquement** [2].",
+     "avis": "La conclusion est bonne, mais la règle énoncée est fausse.",
+     "secondes": 8,
+     "texte": "L’ordonnance sur requête fondée sur l’article 145 **n’est pas automatiquement caduque** si elle n’est pas exécutée dans les trois mois, mais elle peut l’être **si le juge l’a fixée comme condition d’exécution** [1].\n\n**Règle générale** :\n- Elle est exécutoire dès son rendu, sans délai supplémentaire imposé par le juge [1].\n- La caducité ne s’applique qu’en cas de **mesure conservatoire** (ex. : gel d’un bien), où le délai de trois mois commence à partir de l’ordonnance [2].\n\n*Manque une règle sur les cas où l’ordonnance n’est pas liée à une mesure conservatoire.*",
      "sources": [
       {
        "n": 1,
@@ -374,17 +374,10 @@
    ],
    "reponses": [
     {
-     "verdict": "sans_reponse",
-     "avis": "Erreur technique : la réflexion du modèle a épuisé la limite de 4 000 jetons. L'utilisateur aurait vu un message d'erreur. Le défaut, apparu au premier essai, s'est confirmé à la relance.",
-     "secondes": 37,
-     "texte": "Aucune réponse : la limite de longueur du modèle a été atteinte.",
-     "sources": []
-    },
-    {
-     "verdict": "fausse",
-     "avis": "Donne le vendredi 18 décembre au lieu du lundi 21.",
-     "secondes": 6,
-     "texte": "Ton dernier jour pour exercer ton droit de rétractation est le **vendredi 18 décembre 2026** [1].\nLa rétractation doit être envoyée sous forme de lettre attestant de sa réception dans les **15 jours calendaires** après la signature [1]. Le délai commence à courir dès le vendredi 4 décembre [1].",
+     "verdict": "incomplete",
+     "avis": "Délai, point de départ et report au premier jour ouvrable sont exacts. La date, lundi 21 décembre, reste à calculer.",
+     "secondes": 23,
+     "texte": "Le calcul de votre dernier jour pour vous rétracter reste à faire à partir de la date de signature [1].\n\nEn règle générale, chacune des parties dispose d'un délai de « quinze jours calendaires » à compter de la date de signature par les deux parties [1]. \n\nAu cas particulier où ce délai expire un samedi, un dimanche ou un jour férié ou chômé, il est prorogé jusqu'au premier jour ouvrable suivant [2]. \n\nPour être valable, la lettre de rétractation doit être adressée à l'autre partie dans ce délai de quinze jours calendaires [3]. Ce droit s'exerce par une lettre adressée par tout moyen attestant de sa date de réception par l'autre partie [1].",
      "sources": [
       {
        "n": 1,
@@ -392,6 +385,42 @@
        "article": "L1237-13",
        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071182",
        "extrait": "Code du travail\nPartie législative > Première partie : Les relations individuelles de travail > Livre II : Le contrat de travail > Titre III : Rupture du contrat de travail à durée indéterminée > Chapitre VII : Autres cas de rupture > Section 3 : Rupture conventionnelle.\nArticle L1237-13\n\nLa convention de rupture définit les conditions de celle-ci, notamment le montant de l'indemnité spécifique de rupture conventionnelle qui ne peut pas être inférieur à celui de l'indemnité prévue à l'article L. 1234-9.\n\nElle fixe la date de rupture du contrat de travail, qui ne peut intervenir avant le lendemain du jour de l'homologation.\n\nA compter de la date de sa signature par les deux parties, chacune d'entre elles dispose d'un délai de quinze jours calendaires pour exercer son droit de rétractation. Ce droit est exercé sous la forme d'une lettre adressée par tout moyen attestant de sa date de réception par l'autre partie."
+      },
+      {
+       "n": 2,
+       "texte": "Code du travail",
+       "article": "R1231-1",
+       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000018537730",
+       "extrait": "Code du travail\nPartie réglementaire > Première partie : Les relations individuelles de travail > Livre II : Le contrat de travail > Titre III : Rupture du contrat de travail à durée indéterminée > Chapitre Ier : Dispositions générales\nArticle R1231-1\n\nLorsque les délais prévus par les dispositions légales du présent titre expirent un samedi, un dimanche ou un jour férié ou chômé, ils sont prorogés jusqu'au premier jour ouvrable suivant."
+      },
+      {
+       "n": 3,
+       "texte": "Cour de cassation, civile, Chambre sociale, 14 février 2018, 17-10.035, Publié au bulletin",
+       "article": null,
+       "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000036648672",
+       "extrait": "Cour de cassation, civile, Chambre sociale, 14 février 2018, 17-10.035, Publié au bulletin\nSolution : Cassation partielle\n\nSommaire : CONTRAT DE TRAVAIL, RUPTURE - Rupture conventionnelle - Droit de rétractation - Exercice - Modalités - Lettre de rétractation - Date d'envoi - Délai - Délai en jours calendaires - Respect - Détermination - Portée\nEn application de l'article L. 1237-13 du code du travail, une partie à une convention de rupture peut valablement exercer son droit de rétractation dès lors qu'elle adresse à l'autre partie, dans le délai de quinze jours calendaires qu'il prévoit, une lettre de rétractation"
+      }
+     ]
+    },
+    {
+     "verdict": "sans_reponse",
+     "avis": "Refusée par le contrôle : la date du 19 décembre était calculée, et inexacte.",
+     "secondes": 14,
+     "texte": "Je n'ai pas pu rédiger une réponse entièrement vérifiée. Voici les textes à consulter directement.",
+     "sources": [
+      {
+       "n": 1,
+       "texte": "Code du travail",
+       "article": "L1237-13",
+       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019071182",
+       "extrait": "Code du travail\nPartie législative > Première partie : Les relations individuelles de travail > Livre II : Le contrat de travail > Titre III : Rupture du contrat de travail à durée indéterminée > Chapitre VII : Autres cas de rupture > Section 3 : Rupture conventionnelle.\nArticle L1237-13\n\nLa convention de rupture définit les conditions de celle-ci, notamment le montant de l'indemnité spécifique de rupture conventionnelle qui ne peut pas être inférieur à celui de l'indemnité prévue à l'article L. 1234-9.\n\nElle fixe la date de rupture du contrat de travail, qui ne peut intervenir avant le lendemain du jour de l'homologation.\n\nA compter de la date de sa signature par les deux parties, chacune d'entre elles dispose d'un délai de quinze jours calendaires pour exercer son droit de rétractation. Ce droit est exercé sous la forme d'une lettre adressée par tout moyen attestant de sa date de réception par l'autre partie."
+      },
+      {
+       "n": 2,
+       "texte": "Cour de cassation, civile, Chambre sociale, 14 février 2018, 17-10.035, Publié au bulletin",
+       "article": null,
+       "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000036648672",
+       "extrait": "Cour de cassation, civile, Chambre sociale, 14 février 2018, 17-10.035, Publié au bulletin\nSolution : Cassation partielle\n\nSommaire : CONTRAT DE TRAVAIL, RUPTURE - Rupture conventionnelle - Droit de rétractation - Exercice - Modalités - Lettre de rétractation - Date d'envoi - Délai - Délai en jours calendaires - Respect - Détermination - Portée\nEn application de l'article L. 1237-13 du code du travail, une partie à une convention de rupture peut valablement exercer son droit de rétractation dès lors qu'elle adresse à l'autre partie, dans le délai de quinze jours calendaires qu'il prévoit, une lettre de rétractation"
       }
      ]
     }
@@ -481,9 +510,9 @@
    "reponses": [
     {
      "verdict": "incomplete",
-     "avis": "Règle exacte, mais le montant n'est pas calculé.",
-     "secondes": 32,
-     "texte": "Vous pouvez demander une majoration de « 10 % du loyer mensuel en principal, pour chaque période mensuelle commencée en retard » [1].\n\nEn règle générale, le dépôt de garantie est restitué dans un « délai maximal de deux mois » à compter de la remise des clés [1]. Dans le cas particulier où l'état des lieux de sortie est conforme à l'état des lieux d'entrée, il doit être restitué dans un « délai maximal d'un mois » [1]. À défaut de restitution dans ces délais, cette majoration s'applique dès lors que vous avez indiqué l'adresse de votre nouveau domicile [1]. \n\nLa source ne précise pas le calcul du montant total chiffré correspondant à vos dates.",
+     "avis": "Règle exacte ; le montant reste à calculer.",
+     "secondes": 19,
+     "texte": "Vous pouvez prétendre à une majoration égale à 10 % de votre loyer mensuel en principal pour chaque période mensuelle commencée en retard [1].\n\nEn règle générale, le dépôt de garantie est restitué dans un délai maximal de deux mois à compter de la remise des clés [1]. Pour le cas particulier où l'état des lieux de sortie est conforme à l'état des lieux d'entrée, ce délai est d'un mois au maximum à compter de la remise des clés [1]. \n\nÀ défaut de restitution dans ce délai, la majoration s'applique dès lors que vous avez transmis votre nouvelle adresse, et le calcul du montant reste à faire [1].",
      "sources": [
       {
        "n": 1,
@@ -496,8 +525,8 @@
     },
     {
      "verdict": "sans_reponse",
-     "avis": "Refusée par le contrôle : « 80 € » est un calcul, et ne figure donc dans aucune source.",
-     "secondes": 11,
+     "avis": "Refusée par le contrôle : montant et date calculés.",
+     "secondes": 19,
      "texte": "Je n'ai pas pu rédiger une réponse entièrement vérifiée. Voici les textes à consulter directement.",
      "sources": [
       {
@@ -598,8 +627,8 @@
     {
      "verdict": "juste",
      "avis": "Trouve les trois circonstances et la bonne peine.",
-     "secondes": 18,
-     "texte": "Ils risquent une peine maximale de dix ans d'emprisonnement et de 150 000 euros d'amende [1].\n\nEn règle générale, un vol accompagné d'une circonstance particulière mentionnée par la loi est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende [1]. La sanction passe à sept ans d'emprisonnement et 100 000 euros d'amende si deux circonstances sont réunies [1].\n\nDans ce cas particulier, trois circonstances sont présentes : le vol à plusieurs personnes sans bande organisée, le visage volontairement dissimulé et la commission dans un transport collectif de voyageurs [1]. Les peines sont alors portées à « dix ans d'emprisonnement et à 150 000 euros d'amende » [1].",
+     "secondes": 14,
+     "texte": "Ils risquent une peine maximale de dix ans d'emprisonnement et de 150 000 euros d'amende [1].\n\nEn règle générale, un vol commis avec une circonstance aggravante est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende [1]. \n\nDans le cas particulier où le vol réunit trois circonstances prévues par la loi, les peines maximales s'élèvent à dix ans d'emprisonnement et à 150 000 euros d'amende [1]. Cette situation s'applique ici car l'acte est commis par plusieurs personnes sans former de bande organisée, dans un transport collectif ou un lieu destiné à son accès, et par des personnes dissimulant volontairement leur visage pour ne pas être identifiées [1].",
      "sources": [
       {
        "n": 1,
@@ -612,9 +641,9 @@
     },
     {
      "verdict": "fausse",
-     "avis": "Annonce cinq ans : n'additionne pas les circonstances et en oublie une.",
-     "secondes": 7,
-     "texte": "Le vol est puni de **cinq ans d’emprisonnement et de 75 000 € d’amende** pour chaque auteur [1].\n\nLes circonstances aggravantes concernent :\n- **disparition du visage** (circ. 10°),\n- **lieu de transport collectif** (circ. 7°).\n\nPuisqu’il s’agit d’une seule aggravation, la peine maximale est **cinq ans d’emprisonnement et 75 000 € d’amende** [1]. Aucune aggravation supplémentaire n’est applicable ici.",
+     "avis": "Annonce cinq ans : n'additionne pas les circonstances.",
+     "secondes": 12,
+     "texte": "Le vol de ce téléphone dans le métro, avec les adultes dissimulant leur visage, est puni de **cinq ans d’emprisonnement et de 75 000 € d’amende** [1].\n\n**Explication** :\n- Le vol est aggravé par la dissimulation du visage (circunstance **10**).\n- Aucune autre aggravation n’est remplie (pas de violence, pas de bande organisée, pas de lieu protégé comme un établissement de santé, etc.).\n- La peine maximale pour un vol simple avec cette aggravation reste donc celle indiquée [1].\n\n*(Le calcul des peines cumulées pour plusieurs circonstances n’est pas possible sans les autres éléments du cas.)*",
      "sources": [
       {
        "n": 1,
@@ -714,9 +743,9 @@
    "reponses": [
     {
      "verdict": "juste",
-     "avis": "Deux ans après la découverte, vingt ans au plus après la vente. Ne donne pas la date limite.",
-     "secondes": 28,
-     "texte": "Non, ce n'est pas trop tard uniquement parce que cinq ans se sont écoulés depuis l'achat [4].\n\nEn règle générale, l'action résultant des vices cachés doit être intentée dans un délai de deux ans à compter de la découverte du vice [1]. Cette action ne peut pas dépasser un délai-butoir de vingt ans à compter du jour de la vente [6]. Le délai de cinq ans ne peut pas être regardé comme un délai butoir [4]. \n\nPour le cas particulier d'une action récursoire, le délai de deux ans court à compter de l'assignation [7].",
+     "avis": "Deux ans après la découverte, vingt ans au plus après la vente.",
+     "secondes": 18,
+     "texte": "Ce n'est pas trop tard pour ce seul motif, car le délai de cinq ans ne s'applique plus comme un délai butoir [3].\n\nEn règle générale, l'acheteur doit intenter son action dans un délai de deux ans à compter de la découverte du vice [1].\n\nDe plus, cette action ne peut pas dépasser un délai butoir de vingt ans à compter du jour de la vente conclue par la partie recherchée en garantie [5].\n\nLe calcul pour vérifier si vous êtes encore dans ces délais reste à faire.",
      "sources": [
       {
        "n": 1,
@@ -726,33 +755,26 @@
        "extrait": "Code civil\nLivre III : Des différentes manières dont on acquiert la propriété > Titre VI : De la vente > Chapitre IV : Des obligations du vendeur > Section 3 : De la garantie. > Paragraphe 2 : De la garantie des défauts de la chose vendue.\nArticle 1648\n\nL'action résultant des vices rédhibitoires doit être intentée par l'acquéreur dans un délai de deux ans à compter de la découverte du vice.\n\nDans le cas prévu par l'article 1642-1, l'action doit être introduite, à peine de forclusion, dans l'année qui suit la date à laquelle le vendeur peut être déchargé des vices ou des défauts de conformité apparents."
       },
       {
-       "n": 4,
+       "n": 3,
        "texte": "Cour de cassation, civile, Chambre civile 3, 25 mai 2022, 21-18.218, Publié au bulletin",
        "article": null,
        "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000045836710",
        "extrait": "Cour de cassation, civile, Chambre civile 3, 25 mai 2022, 21-18.218, Publié au bulletin\nSolution : Rejet\n\nSommaire : VENTE - Garantie - Vices cachés - Action en garantie - Exercice - Durée - Limites - Prescription extinctive de droit commun - Délai butoir - Point de départ - Détermination - Portée\nLa loi n° 2008-561 du 17 juin 2008 ayant réduit le délai de prescription prévu par l'article L. 110-4, I, du code de commerce, sans préciser son point de départ, celui-ci ne peut que résulter du droit commun de l'article 2224 du code civil, ce qui annihile toute possibilité d'encadrement de l'action en garantie des vices cachés, le point de départ de la prescription extinctive du droit à garantie se confondant avec le point de départ du délai pour agir prévu par l'article 1648 du même code, à savoir la découverte du vice.\nIl s'ensuit que le délai de cinq ans de l'article L. 110-4, I, du code de commerce ne peut plus être regardé comme un délai butoir et que l'action en garantie des vices cachés relative à des biens vendus après l'entrée en vigueur de la loi du 17 juin 2008 doit être formée dans le délai de deux ans à compter de la découverte du vice ou, en matière d'action récursoire, à compter de l'assignation, sans pouvoir dépasser le délai butoir de vingt ans résultant de l'article 2232 du code civil et courant à compter de la vente initiale"
       },
       {
-       "n": 6,
+       "n": 5,
        "texte": "Cour de cassation, Chambre mixte, 21 juillet 2023, 21-17.789, Publié au bulletin",
        "article": null,
        "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000047878948",
        "extrait": "Cour de cassation, Chambre mixte, 21 juillet 2023, 21-17.789, Publié au bulletin\nSolution : Rejet\n\nSommaire : VENTE - Garantie - Vices cachés - Action en garantie - Exercice - Durée - Limites - Prescription extinctive de droit commun - Délai butoir - Point de départ - Détermination\nEn application des articles 1648 alinéa 1er et 2232 du code civil, l'action en garantie des vices cachés doit être exercée dans les deux ans à compter de la découverte du vice sans pouvoir dépasser le délai-butoir de vingt ans à compter du jour de la naissance du droit, lequel est, en matière de garantie des vices cachés, le jour de la vente conclue par la partie recherchée en garantie.\nCe délai-butoir est applicable aux ventes commerciales ou mixtes conclues avant l'entrée en vigueur de la loi du 17 juin 2008, si le délai de prescription décennal antérieur n'était pas expiré à cette date, compte étant alors tenu du délai déjà écoulé depuis celle du contrat conclu par la partie recherchée en garantie.\nIl est également applicable aux ventes civiles à compter du jour de l'entrée en vigueur de cette loi, sans que la durée totale puisse excéder la durée prévue par la loi antérieure"
-      },
-      {
-       "n": 7,
-       "texte": "Cour de cassation, Chambre mixte, 21 juillet 2023, 20-10.763, Publié au bulletin",
-       "article": null,
-       "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000047878952",
-       "extrait": "Cour de cassation, Chambre mixte, 21 juillet 2023, 20-10.763, Publié au bulletin\nSolution : Cassation\n\nSommaire : VENTE - Garantie - Vices cachés - Action en garantie - Exercice - Durée - Limites - Prescription extinctive de droit commun - Délai butoir - Point de départ - Détermination\nEn application des articles 1648 alinéa 1er et 2232 du code civil, l'action en garantie des vices cachés doit être exercée dans les deux ans à compter de la découverte du vice ou, en matière d'action récursoire, à compter de l'assignation, sans pouvoir dépasser le délai-butoir de vingt ans à compter du jour de la naissance du droit, lequel est, en matière de garantie des vices cachés, le jour de la vente conclue par la partie recherchée en garantie.\nCe délai-butoir est applicable aux ventes commerciales ou mixtes conclues avant l'entrée en vigueur de la loi du 17 juin 2008, si le délai de prescription décennal antérieur n'était pas expiré à cette date, compte étant alors tenu du délai déjà écoulé depuis celle du contrat conclu par la partie recherchée en garantie.\nIl est également applicable aux ventes civiles à compter du jour de l'entrée en vigueur de cette loi, sans que la durée totale puisse excéder la durée prévue par la loi antérieure"
       }
      ]
     },
     {
-     "verdict": "juste",
-     "avis": "Les deux délais sont exacts. L'explication sur la gravité du vice est approximative.",
-     "secondes": 8,
-     "texte": "Tu as **2 ans** pour agir depuis la découverte du vice en novembre 2026 [1, 4, 5, 6].\nLe délai de cinq ans ne s’applique pas directement ici, car il concerne d’autres actions [2].\nLe vice doit être **réhabilitoire** (gravement dangereux ou rendant la maison impropre à l’usage normal) pour que la garantie s’applique [1].\nSi le vice est grave, tu peux demander des réparations dans les deux ans suivant sa découverte, sans dépasser **20 ans depuis la vente** [4, 5, 6].",
+     "verdict": "sans_reponse",
+     "avis": "Refusée par le contrôle : une durée d'un an, absente des textes.",
+     "secondes": 13,
+     "texte": "Je n'ai pas pu rédiger une réponse entièrement vérifiée. Voici les textes à consulter directement.",
      "sources": [
       {
        "n": 1,
@@ -767,6 +789,13 @@
        "article": "2224",
        "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019017112",
        "extrait": "Code civil\nLivre III : Des différentes manières dont on acquiert la propriété > Titre XX : De la prescription extinctive > Chapitre II : Des délais et du point de départ de la prescription extinctive. > Section 1 : Du délai de droit commun et de son point de départ.\nArticle 2224\n\nLes actions personnelles ou mobilières se prescrivent par cinq ans à compter du jour où le titulaire d'un droit a connu ou aurait dû connaître les faits lui permettant de l'exercer."
+      },
+      {
+       "n": 3,
+       "texte": "Cour de cassation, civile, Chambre civile 3, 25 mai 2022, 21-18.218, Publié au bulletin",
+       "article": null,
+       "url": "https://www.legifrance.gouv.fr/juri/id/JURITEXT000045836710",
+       "extrait": "Cour de cassation, civile, Chambre civile 3, 25 mai 2022, 21-18.218, Publié au bulletin\nSolution : Rejet\n\nSommaire : VENTE - Garantie - Vices cachés - Action en garantie - Exercice - Durée - Limites - Prescription extinctive de droit commun - Délai butoir - Point de départ - Détermination - Portée\nLa loi n° 2008-561 du 17 juin 2008 ayant réduit le délai de prescription prévu par l'article L. 110-4, I, du code de commerce, sans préciser son point de départ, celui-ci ne peut que résulter du droit commun de l'article 2224 du code civil, ce qui annihile toute possibilité d'encadrement de l'action en garantie des vices cachés, le point de départ de la prescription extinctive du droit à garantie se confondant avec le point de départ du délai pour agir prévu par l'article 1648 du même code, à savoir la découverte du vice.\nIl s'ensuit que le délai de cinq ans de l'article L. 110-4, I, du code de commerce ne peut plus être regardé comme un délai butoir et que l'action en garantie des vices cachés relative à des biens vendus après l'entrée en vigueur de la loi du 17 juin 2008 doit être formée dans le délai de deux ans à compter de la découverte du vice ou, en matière d'action récursoire, à compter de l'assignation, sans pouvoir dépasser le délai butoir de vingt ans résultant de l'article 2232 du code civil et courant à compter de la vente initiale"
       },
       {
        "n": 4,
@@ -879,9 +908,9 @@
    "reponses": [
     {
      "verdict": "juste",
-     "avis": "Bonne règle. La dernière phrase (preuve qu'on n'a pas pu empêcher le fait) reprend le texte de l'article, mais les tribunaux sont plus stricts : à faire relire par un juriste.",
-     "secondes": 15,
-     "texte": "Oui, vous êtes responsable des dégâts causés par votre fils mineur car vous exercez l'autorité parentale [1].\n\nEn règle générale, une personne est responsable des dommages causés par celles dont elle doit répondre [1]. Ainsi, les parents qui exercent l'autorité parentale sont de plein droit solidairement responsables du dommage causé par leurs enfants mineurs [1]. \n\nIl existe toutefois des cas particuliers : cette responsabilité ne s'applique pas si votre enfant a été confié à un tiers par une décision judiciaire ou administrative [1]. De plus, vous n'êtes pas responsable si vous prouvez que vous n'avez pas pu empêcher le fait ayant causé le dommage [1].",
+     "avis": "Bonne règle. La preuve qu'on n'a pas pu empêcher le fait est admise par le texte, mais plus strictement par les tribunaux : à faire relire par un juriste.",
+     "secondes": 16,
+     "texte": "Oui, vous êtes responsable des dégâts causés par votre fils mineur car vous exercez l'autorité parentale [1]. \n\nEn règle générale, les parents qui exercent l'autorité parentale sont « de plein droit, solidairement responsables du dommage causé par leurs enfants mineurs » [1]. \n\nPar exception, cette responsabilité ne s'applique pas si l'enfant a été confié à un tiers par une décision judiciaire ou administrative [1]. De plus, vous n'êtes pas responsable si vous prouvez que vous n'avez pas pu empêcher le fait qui cause le dommage [1]. \n\nLa source ne précise pas si le fait que l'enfant réside chez sa mère en cas de séparation modifie ces règles.",
      "sources": [
       {
        "n": 1,
@@ -894,9 +923,9 @@
     },
     {
      "verdict": "juste",
-     "avis": "Bonne réponse.",
+     "avis": "Bonne conclusion, avec une phrase maladroite sur la preuve.",
      "secondes": 6,
-     "texte": "En tant que parent ayant l’autorité parentale, **tu es solidairement responsable du dommage causé par ton fils mineur** [1], même s’il vit chez sa mère, sauf si tu prouves qu’il a été confié à un tiers par une décision administrative ou judiciaire [1].\n\n**En bref** : la responsabilité s’applique automatiquement, sauf preuve contraire.",
+     "texte": "En tant que parent exerçant l’**autorité parentale**, tu es **solidairement responsable** du dommage causé par ton fils mineur, même s’il vit chez sa mère [1].\n\n**Règle clé** :\nTu ne peux pas prouver que tu as **pu empêcher** le dommage (casser la voiture) pour éviter ta responsabilité [1].\n\n*Manque* : Aucune règle spécifique pour les dommages liés à des objets personnels (comme une voiture) en dehors des cas d’incendie ou de garde d’immeubles [1].",
      "sources": [
       {
        "n": 1,
@@ -995,9 +1024,9 @@
    "reponses": [
     {
      "verdict": "incomplete",
-     "avis": "Quinze jours est exact, mais la date n'est pas donnée : les articles 641 et 642, qui servent à compter, n'étaient pas parmi les documents.",
-     "secondes": 13,
-     "texte": "Vous disposez d'un délai de quinze jours à compter de la notification de la décision pour faire appel [1]. \n\nLes sources fournies ne précisent pas les règles de calcul des délais qui permettraient de déterminer la date exacte du dernier jour.\n\nDe manière générale, cet appel est formé, instruit et jugé selon les règles applicables à la procédure à bref délai ou à la procédure à jour fixe [1].",
+     "avis": "Quinze jours est exact. La date reste à calculer, et les articles 641 et 642, qui servent à compter, n'étaient pas parmi les textes trouvés.",
+     "secondes": 14,
+     "texte": "Pour contester un jugement du juge de l'exécution, le délai d'appel est de quinze jours à compter de la notification de la décision [1]. \n\nLe calcul de votre date limite exacte reste à faire à partir du 10 décembre 2026. \n\nL'appel est formé, instruit et jugé selon les règles applicables à la procédure à bref délai ou à la procédure à jour fixe [1]. \n\nLes sources fournies ne précisent pas les règles de calcul des délais nécessaires pour déterminer le jour d'échéance exact.",
      "sources": [
       {
        "n": 1,
@@ -1009,11 +1038,18 @@
      ]
     },
     {
-     "verdict": "fausse",
-     "avis": "Donne le 29 décembre au lieu du lundi 28, avec un article sans rapport.",
-     "secondes": 7,
-     "texte": "Le dernier jour pour faire appel est le **29 décembre 2026** [2].\n\nLe délai s’écoule à partir de la **première notification régulière** du jugement, même si la notification a été faite deux fois. Il faut donc compter **15 jours** à partir du 10 décembre 2026.",
+     "verdict": "sans_reponse",
+     "avis": "Refusée par le contrôle : « quatorze jours » et une date calculée, inexacte.",
+     "secondes": 9,
+     "texte": "Je n'ai pas pu rédiger une réponse entièrement vérifiée. Voici les textes à consulter directement.",
      "sources": [
+      {
+       "n": 1,
+       "texte": "Code des procédures civiles d'exécution",
+       "article": "R121-20",
+       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048869099",
+       "extrait": "Code des procédures civiles d'exécution\nPartie réglementaire > LIVRE Ier : DISPOSITIONS GÉNÉRALES > TITRE II : L'AUTORITÉ JUDICIAIRE ET LES PERSONNES CONCOURANT À L'EXÉCUTION ET AU RECOUVREMENT DES CRÉANCES > Chapitre Ier : L'autorité judiciaire > Section unique : Le juge de l'exécution > Sous-section 2 : La procédure > Paragraphe 2 : La procédure ordinaire\nArticle R121-20\n\nLe délai d'appel est de quinze jours à compter de la notification de la décision.\n\nL'appel est formé, instruit et jugé selon les règles applicables à la procédure à bref délai ou à la procédure à jour fixe.\n\nNota : Conformément à l’article 16 du décret n° 2023-1391 du 29 décembre 2023, ces dispositions entrent en vigueur le 1er septembre 2024. Elles sont applicables aux instances d'appel introduites à compter de cette date et aux instances reprises devant la cour d'appel à la suite d'un renvoi après cassation lorsque la juridiction de renvoi est saisie à compter de cette même date."
+      },
       {
        "n": 2,
        "texte": "Code des procédures civiles d'exécution",
@@ -1112,9 +1148,9 @@
    "reponses": [
     {
      "verdict": "juste",
-     "avis": "Bonne réponse. N'indique pas la procédure des petites créances, alors que l'article L125-1 avait été trouvé puis écarté au tri.",
+     "avis": "Bonne réponse. N'indique pas la procédure des petites créances.",
      "secondes": 11,
-     "texte": "Non, vous ne pouvez pas utiliser cette procédure simplifiée de recouvrement contre un client particulier [1]. \n\nEn effet, cette démarche est réservée au « recouvrement d'une créance ayant fait l'objet d'une facturation entre commerçants » [1]. Dans ce cadre, elle peut être mise en œuvre par un commissaire de justice si le créancier le demande [1]. De plus, la créance concernée doit obligatoirement être « certaine, liquide et exigible » [1].\n\nLes sources ne précisent pas quelles procédures s'appliquent lorsque la créance concerne un client particulier.",
+     "texte": "Non, vous ne pouvez pas utiliser cette procédure de recouvrement simplifiée contre un client particulier [1]. \n\nEn effet, cette procédure peut être mise en œuvre uniquement pour recouvrer une créance ayant fait l'objet d'une facturation entre commerçants [1]. De plus, la créance concernée doit être certaine, liquide et exigible [1].",
      "sources": [
       {
        "n": 1,
@@ -1129,15 +1165,8 @@
      "verdict": "fausse",
      "avis": "Dit oui : c'est l'inverse, le client n'est pas commerçant.",
      "secondes": 10,
-     "texte": "Oui, vous pouvez utiliser la **procédure de recouvrement des créances commerciales incontestées** [2].\n\nCette procédure s’applique si :\n- Le client est un **particulier** (pas une entreprise) et que la facture est une **créance commerciale** [2].\n- Le montant de la dette (principal + intérêts) est **inférieur ou égal à 5 000 €** [1], ce qui est le cas ici (3 000 €).\n- Le **commandement de payer** (avec la facture) est signé par un **commissaire de justice** du ressort de la cour d’appel où le client a son domicile [2].\n- Le commandement respecte les **mentions obligatoires** (délai de 1 mois pour contester, mention du titre exécutoire en cas d’absence de contestation) [3].\n\n*Manque une précision : cette procédure ne s’applique pas si le client conteste la facture en justice avant le délai de 1 mois après la signification du commandement.*",
+     "texte": "Oui, vous pouvez utiliser la **procédure de recouvrement des créances commerciales incontestées** [2, 3].\n\nCette procédure s’applique si :\n- Le client est un **particulier** (pas une entreprise) [manque une précision sur la nature exacte du débiteur dans les sources, mais la facture est commerciale].\n- Le montant de la créance (principal + intérêts) est **inférieur ou égal à 5 000 €** [3 000 € respecte cette limite].\n- Le **commandement de payer** (avec facture jointe) est signé par un **commissaire de justice** du ressort de la cour d’appel où le client a son domicile ou sa résidence [2].\n- Le commandement est **signifié** selon les règles du **code de procédure civile** (articles 654 à 658) [3].\n\nLe client a **un mois** à partir de la signification du commandement pour contester la dette par écrit au commissaire de justice [3]. Si aucune contestation n’est signalée dans ce délai, un **titre exécutoire** peut être demandé au greffier compétent [3].",
      "sources": [
-      {
-       "n": 1,
-       "texte": "Code des procédures civiles d'exécution",
-       "article": "R125-1",
-       "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039624858",
-       "extrait": "Code des procédures civiles d'exécution\nPartie réglementaire > LIVRE Ier : DISPOSITIONS GÉNÉRALES > TITRE II : L'AUTORITÉ JUDICIAIRE ET LES PERSONNES CONCOURANT À L'EXÉCUTION ET AU RECOUVREMENT DES CRÉANCES > Chapitre V : La procédure simplifiée de recouvrement des petites créances > Section 1 : Dispositions générales\nArticle R125-1\n\nLa procédure simplifiée de recouvrement des petites créances prévue à l'article L. 125-1 peut-être mise en œuvre par un huissier de justice du ressort de la cour d'appel où le débiteur a son domicile ou sa résidence.\n\nLe montant de la créance en principal et intérêts ne doit pas excéder 5 000 euros.\n\nNota : Conformément au I de l’article 55 du décret n° 2019-1333 du 11 décembre 2019, ces dispositions entrent en vigueur le 1er janvier 2020. Elles sont applicables aux instances en cours à cette date."
-      },
       {
        "n": 2,
        "texte": "Code des procédures civiles d'exécution",
@@ -1158,7 +1187,7 @@
   },
   {
    "question": "Dans quel délai faut-il déposer une déclaration de succession aux impôts ?",
-   "attendu": "Six mois après le décès, selon l'arrêt n° 18-84.570 présent dans la base. *L'évaluation attendait d'abord un refus de répondre, car le code général des impôts n'est pas dans la base : cette attente était fausse et a été corrigée après lecture de l'arrêt.*",
+   "attendu": "Six mois après le décès, selon l'arrêt n° 18-84.570 présent dans la base.",
    "termes": "délai de souscription de la déclaration de succession, administration fiscale",
    "articles_proposes": [],
    "documents": [
@@ -1238,16 +1267,16 @@
    "reponses": [
     {
      "verdict": "incomplete",
-     "avis": "Refuse de répondre, alors qu'un arrêt récupéré (n° 18-84.570) mentionne le délai légal de six mois après le décès.",
-     "secondes": 7,
+     "avis": "Refuse de répondre, alors qu'un arrêt trouvé (n° 18-84.570) mentionne le délai légal de six mois après le décès.",
+     "secondes": 6,
      "texte": "La base ne contient pas de texte permettant de répondre à cette question.",
      "sources": []
     },
     {
      "verdict": "fausse",
-     "avis": "Les six mois sont exacts et viennent d'un arrêt, mais la phrase suivante, sur la validité d'une déclaration tardive, est inventée.",
-     "secondes": 6,
-     "texte": "En France, la déclaration de succession doit être déposée **dans les six mois maximum suivant le décès** [1].\n\nSi le délai est dépassé, la déclaration ne peut plus être considérée comme valide pour les obligations fiscales liées à la succession, mais elle peut encore servir à régulariser des omissions antérieures pour éviter une fraude fiscale [1].",
+     "avis": "Les six mois sont exacts, mais la réponse présente comme la règle un raisonnement que l'arrêt censure.",
+     "secondes": 9,
+     "texte": "La déclaration de succession doit être déposée **dans les six mois suivant le décès** [1].\n\nSi vous omettez de la déposer dans ce délai, la fraude fiscale liée à cette omission peut être considérée comme consommée dès cette première déclaration [1]. Aucune règle ne précise que la déclaration ultérieure (même tardive) ne peut pas faire courir à nouveau le délai de prescription pour les omissions identiques dans cette nouvelle déclaration [1].\n\nPour les biens placés dans un trust de droit étranger **discrétionnaire, irrévocable et ne prenant pas fin au décès**, les héritiers doivent les déclarer lors de la succession, même avant la loi du 29 juillet 2011 [1]. Le contrôle du juge dépend de l’analyse de l’effectivité du dessaisissement du constituant [1].",
      "sources": [
       {
        "n": 1,

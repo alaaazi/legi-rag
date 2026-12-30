@@ -30,8 +30,8 @@ export function EvaluationView({ active, onReplay }: { active: boolean; onReplay
   return (
     <>
       <PageTitle title="Dix questions difficiles, deux modèles">
-        Les réponses sont reproduites telles quelles, erreurs comprises. Aucun juriste n'a relu l'avis porté sur chacune :
-        ouvrez les sources pour vous faire le vôtre.
+        Gemini 3.8 Flash est le modèle retenu. Un petit modèle local a aussi été essayé, pour garder les questions sur place :
+        il ne suffit pas. Les réponses sont reproduites telles quelles, et aucun juriste n'a relu l'avis porté sur chacune.
       </PageTitle>
       {error ? <ErrorMessage>{error}</ErrorMessage> : !data || !current ? active && <Waiting>Chargement…</Waiting> : (
         <>

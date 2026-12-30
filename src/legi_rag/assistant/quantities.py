@@ -29,7 +29,8 @@ _LINKS = frozenset({",", "ou", "et", "a", "(", ")", "-"})  # « 6 à 11 ans », 
 _TOKEN_RE = re.compile(r"\d{1,3}(?:[ .]\d{3})+(?!\d)|\d+(?:,\d+)?|[a-z]+|\S")
 
 
-def _fold(text: str) -> str:
+def fold(text: str) -> str:
+    """Minuscules, sans accents ni marques de gras, espaces simples."""
     text = unicodedata.normalize("NFKD", text.lower().replace("pour cent", "%"))
     text = "".join(c for c in text if not unicodedata.combining(c))
     return re.sub(r"[\s*_]+", " ", text)  # les marques de gras séparent parfois le nombre de son unité
@@ -54,7 +55,7 @@ def extract_quantities(text: str) -> dict[tuple[float, str], str]:
 
     Lecture mot à mot, en une passe : le temps reste proportionnel à la longueur, même sur un texte piégé.
     """
-    text = _fold(text)
+    text = fold(text)
     found: dict[tuple[float, str], str] = {}
     numbers: list[tuple[float, str]] = []  # nombres lus depuis le dernier mot ordinaire, avec leur écriture
     words: list[int] = []  # nombre en lettres en cours de lecture

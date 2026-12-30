@@ -10,6 +10,7 @@ from collections.abc import Sequence
 from legi_rag.domain.models import Passage
 from legi_rag.domain.references import extract_article_references, extract_case_numbers, normalize_num
 
+from .dates import PartialDate, extract_dates, is_supported
 from .quantities import extract_quantities
 
 _CITATION_RE = re.compile(r"\[(\d{1,2}(?:\s*[,;]\s*\d{1,2})*)\]")
@@ -40,6 +41,14 @@ def _known_articles(passages: Sequence[Passage]) -> dict[str, set[str | None]]:
     return known
 
 
+def _known_dates(passages: Sequence[Passage], question: str) -> set[PartialDate]:
+    """Dates des sources et de la question. Pas celle du jour : un modèle peut la donner comme échéance."""
+    known = {PartialDate.of(p.date) for p in passages if p.date}
+    return known.union(
+        *(extract_dates(t) for p in passages for t in (p.content, p.label)), extract_dates(question)
+    )
+
+
 def find_problems(text: str, passages: Sequence[Passage], question: str = "") -> list[str]:
     """Ce qui empêche d'afficher la réponse. Liste vide : tout ce qui est contrôlable est vérifié."""
     problems: list[str] = []
@@ -68,6 +77,13 @@ def find_problems(text: str, passages: Sequence[Passage], question: str = "") ->
         f"« {written} » ne figure dans aucune source"
         for quantity, written in extract_quantities(body).items()
         if quantity not in known_quantities
+    ]
+    known_dates = _known_dates(passages, question)
+    problems += [
+        f"la date « {date.label} » ne figure ni dans les sources ni dans la question : "
+        "donne le délai et son point de départ, sans calculer de date"
+        for date in sorted(extract_dates(body), key=str)
+        if not is_supported(date, known_dates)
     ]
     if "<source" in text:
         problems.append("la réponse recopie les balises des sources au lieu de rédiger")

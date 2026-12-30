@@ -1,9 +1,9 @@
 # Évaluation : détail des 29 questions
 
 Ce fichier contient les questions, les documents récupérés, les réponses générées, les paramètres de recherche et les scores
-du 29 décembre 2026. L'analyse et les limites sont dans [evaluation.md](evaluation.md).
+du 29 décembre 2026. L'analyse et les limites sont dans [evaluation.md](../evaluation.md).
 L'essai suivant, avec une question reformulée avant la recherche, est dans
-[evaluation-reformulation.md](evaluation-reformulation.md).
+[reformulation.md](reformulation.md).
 
 **Sommaire** : [Scores](#1-scores-actuels) · [Paramètres](#2-paramètres) · [Les 29 questions](#3-les-29-questions) ·
 [Détail par question](#4-documents-récupérés-et-réponses)
@@ -42,7 +42,7 @@ Sur les 21 questions qui ont une réponse dans la base, l'article attendu est pa
 | Jamais vues (4) | recherche complète, questions de type : reference | 100 % | 100 % | 100 % | 1,00 |
 
 « Rang ≤ 8 » : le bon article est dans les 8 premiers. « MRR » : moyenne de 1/rang ; 1 veut dire toujours premier.
-Les 85 questions sont dans [questions_recherche.jsonl](../evaluation/questions_recherche.jsonl).
+Les 85 questions sont dans [questions_recherche.jsonl](../../evaluation/questions_recherche.jsonl).
 
 ## 2. Paramètres
 
@@ -72,9 +72,9 @@ Les 85 questions sont dans [questions_recherche.jsonl](../evaluation/questions_r
 |---|---|
 | Étapes | tri des documents, rédaction, contrôle par du code, une correction au plus |
 | Température | 0 |
-| Longueur maximale | 4 000 jetons par appel |
-| Consignes | [prompts.py](../src/legi_rag/assistant/prompts.py) |
-| Contrôles | [verification.py](../src/legi_rag/assistant/verification.py) |
+| Longueur maximale | 4 000 jetons par appel (8 000 pour Gemini depuis le 30 décembre) |
+| Consignes | [prompts.py](../../src/legi_rag/assistant/prompts.py) |
+| Contrôles | [verification.py](../../src/legi_rag/assistant/verification.py) |
 
 ### Base
 

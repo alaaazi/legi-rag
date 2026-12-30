@@ -18,4 +18,4 @@ la recherche ordinaire.
 3 secondes de plus et coûte environ 0,0006 $ par question avec Gemini 3.8 Flash. **La question sort de l'infrastructure** si le modèle
 est extérieur : c'est pourquoi l'option est éteinte par défaut, et la page web le signale. Les articles proposés viennent de la
 mémoire du modèle : le gain est plus faible pour une règle récente. Mesures et limites :
-[evaluation-reformulation.md](../evaluation-reformulation.md).
+[reformulation.md](../mesures/reformulation.md).

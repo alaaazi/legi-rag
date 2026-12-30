@@ -54,8 +54,8 @@ stateDiagram-v2
    de langage reformule d'abord la question ([ADR 0007](adr/0007-reformuler-la-question.md)).
 2. **Trier.** Le modèle écarte les sources qui emploient les mêmes mots pour une autre situation.
 3. **Rédiger.** À partir des sources gardées, avec un ton différent pour un justiciable et pour un professionnel.
-4. **Contrôler.** Du code, sans modèle : chaque `[n]` existe ; chaque article (numéro et code), pourvoi, durée et
-   montant figure dans les sources ; chaque citation de 25 caractères ou plus est recopiée mot pour mot. Une réponse en
+4. **Contrôler.** Du code, sans modèle : chaque `[n]` existe ; chaque article (numéro et code), pourvoi, date,
+   durée et montant figure dans les sources ou la question ; chaque citation de 25 caractères ou plus est recopiée mot pour mot. Une réponse en
    défaut est corrigée une fois, puis écartée au profit de la liste des textes.
 
 Ces contrôles garantissent que les références existent et viennent des sources. Ils ne garantissent pas que le

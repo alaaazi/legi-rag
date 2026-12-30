@@ -13,13 +13,13 @@ rédaction, contrôle, évaluation, API et interface web.
 ![Démonstration : une question posée, la réponse et ses sources, puis la vérification d'un projet de décision](docs/images/demonstration.gif)
 
 *La vraie interface, pilotée par un script. La réponse est celle que Gemini 3.8 Flash a donnée pendant l'évaluation, rejouée ;
-ses 17 secondes d'attente sont accélérées. Le projet de décision est fictif.*
+ses 19 secondes d'attente sont accélérées. Le projet de décision est fictif.*
 
 ## Ce que fait l'outil
 
 - **Poser une question.** L'outil cherche les textes et les arrêts utiles, puis un modèle rédige une réponse sourcée. Si un
-  article, un pourvoi, une durée, un montant ou une longue citation ne vient pas des sources ou de la question, la réponse est
-  refusée.
+  article, un pourvoi, une date, une durée, un montant ou une longue citation ne vient ni des sources ni de la question, la
+  réponse est refusée.
 - **Vérifier un projet de décision.** On dépose un document Word. Chaque article et chaque pourvoi cité est recherché dans
   les textes en vigueur. L'outil signale ce qui est introuvable, imprécis ou bientôt abrogé. Cette partie n'utilise aucun
   modèle de langage, et le document n'est ni enregistré ni transmis à un service extérieur.
@@ -83,22 +83,24 @@ L'enchaînement des étapes est écrit avec LangGraph. Le détail est dans [l'ar
 |---|---|
 | Contrôle des références, sur 300 vrais arrêts | 305 références vérifiables sur 308 retrouvées ; les 3 autres sont de vraies anomalies |
 | Recherche du bon article, sur 43 questions jamais utilisées pour régler l'outil | dans les 8 premiers résultats : 88 %, et 100 % avec la reformulation de la question |
-| Réponses de Gemini 3.8 Flash à 10 questions difficiles et nouvelles, avec reformulation | 6 justes, 3 incomplètes, 0 fausse, 1 sans réponse |
-| Réponses d'un petit modèle local aux mêmes questions | 3 justes, 6 fausses, 1 sans réponse |
+| Réponses à 10 questions difficiles et nouvelles, avec Gemini 3.8 Flash | 6 justes, 3 incomplètes, 0 fausse, 1 sans réponse |
 
-![Deux modèles répondent à la même question : le premier a raison, le second se trompe](docs/images/resultats-evaluation.png)
+Ce test a servi à améliorer l'outil : les dates sont maintenant contrôlées, et la question restée sans réponse en reçoit une.
 
-Sur 29 questions plus simples, qui avaient servi aux réglages, Gemini obtenait 29 sur 29 : ce score était trop flatteur, d'où
-le second test. Méthode et réponses complètes : [évaluation](docs/evaluation.md),
-[reformulation](docs/evaluation-reformulation.md), [dix questions](docs/evaluation-10-questions.md).
+**Choix du modèle.** Un petit modèle qui tient sur un ordinateur portable a aussi été essayé, pour garder les questions sur
+place. Avec les mêmes textes et les mêmes contrôles, il donne 3 réponses justes et 6 fausses : il n'a pas été retenu.
+L'application garde une page pour comparer deux modèles.
+
+![Page de comparaison : la grille des dix questions, puis les réponses des deux modèles à l'une d'elles](docs/images/resultats-evaluation.png)
+
+Méthode, comparaison et limites : [évaluation](docs/evaluation.md).
 
 ## Limites connues
 
-- Le contrôle d'une réponse ne vérifie ni les dates, ni les calculs, ni le raisonnement. Le petit modèle local a ainsi
-  affiché deux dates fausses.
-- L'outil ne calcule pas les délais.
-- Le petit modèle local, seul à garder la question sur place, n'est pas assez fiable pour rédiger des réponses. Le contrôle
-  des références, lui, fonctionne sans modèle.
+- Le contrôle vérifie ce qui est cité, pas le raisonnement : la relecture humaine reste nécessaire.
+- L'outil donne le délai et son point de départ, mais ne calcule ni la date limite ni un montant.
+- Avec Gemini, la question sort de l'infrastructure. Pour de vraies affaires, il faudrait un modèle plus grand hébergé sur
+  place. Le contrôle des références, lui, fonctionne sans modèle.
 - Les réponses ont été notées sans relecture par un juriste.
 - La base couvre douze textes et une partie de la jurisprudence : [périmètre](docs/donnees.md).
 
@@ -146,7 +148,7 @@ La page web est sur <http://127.0.0.1:8000>, la documentation de l'API sur `/doc
 Avec `LLM_COMPARE=gemini`, la page propose de comparer deux modèles côte à côte, sur la même question.
 
 Avec `QUERY_REWRITER=gemini`, un modèle traduit d'abord la question en termes juridiques. La recherche trouve alors le bon
-article plus souvent, mais la question est envoyée à ce modèle : [mesures](docs/evaluation-reformulation.md).
+article plus souvent, mais la question est envoyée à ce modèle : [mesures](docs/mesures/reformulation.md).
 
 En production (`ENVIRONMENT=production`), l'en-tête `X-API-Key` est obligatoire.
 

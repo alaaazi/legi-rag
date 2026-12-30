@@ -365,7 +365,10 @@ Le contrôle est dans [verification.py](../src/legi_rag/assistant/verification.p
 
 - aucune source n'est citée, ou si une source `[n]` n'existe pas ;
 - un article (son numéro **et** son code) ou un pourvoi cité ne figure dans aucune source ;
-- une durée, un montant ou un taux ne figure dans aucune source, qu'il soit écrit en chiffres ou en lettres ;
+- une durée, un montant ou un taux ne figure ni dans les sources ni dans la question, qu'il soit écrit en chiffres ou en
+  lettres ;
+- une date ne figure ni dans les sources ni dans la question. Un modèle compte mal les délais : l'outil donne le délai et
+  son point de départ, et laisse le calcul au lecteur ;
 - une citation longue entre guillemets n'est pas recopiée mot pour mot.
 
 **Ce que ce contrôle ne garantit pas** : que le raisonnement est juste. Une réponse peut citer le bon article et mal
@@ -466,8 +469,8 @@ sequenceDiagram
 | Niveau                       | Ce qu'il vérifie                                                  | Commande                                |
 | ---------------------------- | ------------------------------------------------------------------ | --------------------------------------- |
 | Style et types               | Code homogène, types cohérents partout                           | `ruff check .` et `mypy`            |
-| 177 tests unitaires          | Chaque règle prise seule, sans base ni réseau                    | `pytest tests/unit`                   |
-| 49 tests d'intégration      | Le vrai SQL sur un vrai Postgres, et l'API complète               | `pytest tests/integration`            |
+| 201 tests unitaires          | Chaque règle prise seule, sans base ni réseau                    | `pytest tests/unit`                   |
+| 51 tests d'intégration      | Le vrai SQL sur un vrai Postgres, et l'API complète               | `pytest tests/integration`            |
 | Évaluation de la recherche  | 85 questions dont on connaît le bon article                       | `python -m evaluation.run retrieval`  |
 | Évaluation des réponses    | 29 questions, dont 5 sur des règles de 2026 et 8 auxquelles il **ne faut pas** répondre | `python -m evaluation.run answers`    |
 | Évaluation des références | Le contrôle appliqué à de vrais arrêts                         | `python -m evaluation.run references` |
@@ -481,10 +484,10 @@ les mêmes questions donnerait un résultat trop flatteur.
   vraies anomalies, comme un « L. » oublié.
 - **Recherche** : sur des questions jamais utilisées pour régler, le bon article est dans les 8 premiers 88 % du temps.
 - **Réponses** : à textes et contrôles identiques, 27 bonnes sur 29 avec Gemini 3.8 Flash, contre 17 avec un petit modèle qui
-  tient sur un ordinateur portable. Les deux échecs de Gemini viennent de la recherche, pas de la rédaction. La page web
-  permet de comparer les deux modèles côte à côte (`LLM_COMPARE`).
+  tient sur un ordinateur portable. C'est ce qui a fait choisir Gemini. Ses deux échecs viennent de la recherche, pas de la
+  rédaction. La page web permet de comparer deux modèles côte à côte (`LLM_COMPARE`).
 - **Avec la reformulation de la question**, sur option : le bon article est dans les 8 premiers pour les 43 questions jamais
-  vues, et Gemini donne 29 bonnes réponses sur 29 ([mesures et limites](evaluation-reformulation.md)).
+  vues, et Gemini donne 29 bonnes réponses sur 29 ([mesures et limites](mesures/reformulation.md)).
 
 ## 12. Ce qui a changé depuis la première version
 
@@ -500,6 +503,7 @@ que rien ne signalait.
 | Un **même numéro** dans deux codes prêtait à confusion | L'article d'un autre code pouvait passer devant | Le code cité est lu et respecté |
 | **Hors périmètre**, l'outil répondait à côté | Une question sur le dépôt de garantie d'un logement recevait les règles du contrat de dépôt | Loi sur les baux ajoutée, tri des sources, abstention |
 | **Rien ne vérifiait** ce que l'IA écrivait | Un article inventé pouvait être affiché | Contrôle par du code, une correction, puis abstention |
+| Une **échéance mal calculée** passait le contrôle | Deux dates fausses affichées lors de l'évaluation | Une date absente des sources et de la question est refusée |
 | L'API n'avait **pas d'authentification** | N'importe qui pouvait l'utiliser | Clé obligatoire en production |
 
 ### Ce qui a été construit, dans l'ordre
@@ -516,8 +520,6 @@ flowchart TB
   H --> I["9. Page web"]
   I --> J["10. Chargement complet<br/>et mesures finales"]
 ```
-
-L'historique Git garde la version d'origine (premier commit), puis une étape par commit.
 
 Le projet a été développé avec l'appui d'un assistant de programmation IA. Les tests, les mesures et les décisions écrites
 servent à ce que chaque choix puisse être vérifié et discuté.
@@ -549,5 +551,5 @@ exacte. Du code la donne sans erreur de hasard, vite, et de façon explicable.
 - Les archives ouvertes de cours d'appel sont incomplètes. La source complète est l'API Judilibre de la Cour de cassation,
   qui demande une inscription.
 - La mise à jour quotidienne automatique est prête, mais désactivée tant qu'elle n'est pas activée dans le dépôt GitHub.
-- L'image Docker et l'intégration continue sont écrites, mais n'ont pas encore été exécutées.
+- L'outil ne calcule ni les délais ni les montants : il donne la règle et les textes qui servent au calcul.
 - L'outil aide à la recherche. Il ne remplace ni la lecture des textes, ni l'appréciation du juge.

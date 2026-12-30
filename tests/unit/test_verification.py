@@ -1,4 +1,8 @@
+import datetime as dt
+from dataclasses import replace
+
 from builders import passage
+from legi_rag.assistant.dates import PartialDate
 from legi_rag.assistant.verification import cited_numbers, find_problems
 
 SOURCES = [
@@ -59,3 +63,23 @@ def test_altered_quote_is_refused() -> None:
 
 def test_shortened_quote_is_accepted() -> None:
     assert find_problems("« Le salarié a droit […] sous réserve de l'article L. 1234-5 » [1].", SOURCES) == []
+
+
+QUESTION = "Le jugement m'a été notifié le 10 décembre 2026. Quel est mon dernier jour pour faire appel ?"
+
+
+def test_date_absent_from_the_sources_and_the_question_is_refused() -> None:
+    [problem] = find_problems("Le dernier jour est le **29 décembre 2026** [1].", SOURCES, QUESTION)
+    assert "29 décembre 2026" in problem
+
+
+def test_dates_from_the_question_and_the_sources_are_accepted() -> None:
+    decision = replace(passage("1240", "Texte applicable depuis le 1er octobre 2016."), date=dt.date(2024, 4, 4))
+    text = "Notifié le 10 décembre 2026, arrêt du 4 avril 2024, règle d'octobre 2016 [1]."
+    assert find_problems(text, [decision], QUESTION) == []
+
+
+def test_today_given_as_a_deadline_is_refused() -> None:
+    today = PartialDate.of(dt.date.today())
+    [problem] = find_problems(f"Le dernier jour est le {today.label} [1].", SOURCES, "Quel délai ?")
+    assert today.label in problem

@@ -1,8 +1,8 @@
 # Évaluation : reformuler la question avant la recherche
 
 Essai du 29 décembre 2026. La question est d'abord traduite en termes juridiques par Gemini 3.8 Flash, puis cherchée.
-État précédent : [evaluation.md](evaluation.md) et [evaluation-details.md](evaluation-details.md).
-Décision technique : [ADR 0007](adr/0007-reformuler-la-question.md).
+État précédent : [evaluation.md](../evaluation.md) et [29-questions.md](29-questions.md).
+Décision technique : [ADR 0007](../adr/0007-reformuler-la-question.md).
 
 **Sommaire** : [Résultat](#1-résultat) · [Pourquoi](#2-pourquoi-cet-essai) · [Méthode](#3-ce-qui-a-été-fait) ·
 [Recherche](#4-mesures-de-la-recherche) · [Réponses](#5-mesures-des-réponses) · [Coût et temps](#6-coût-temps-et-confidentialité) ·
@@ -52,11 +52,10 @@ Gemini tombe en panne ou rend un texte illisible, la recherche ordinaire répond
 | Poids de la question d'origine | 1 |
 | Poids des termes | 1 |
 | Poids des articles proposés | 1, soit `1 / (20 + rang)` |
-| Autres réglages | inchangés, voir [evaluation-details.md](evaluation-details.md#2-paramètres) |
-| Consigne et lecture de la sortie | [rewriting.py](../src/legi_rag/retrieval/rewriting.py) |
+| Autres réglages | inchangés, voir [29-questions.md](29-questions.md#2-paramètres) |
+| Consigne et lecture de la sortie | [rewriting.py](../../src/legi_rag/retrieval/rewriting.py) |
 
-**Précautions.** Le premier exemple écrit dans la consigne reprenait par erreur la situation d'une question de test (une maison
-héritée, article 815). Il a été remplacé avant toute mesure. Les poids ont été choisis sur les 42 questions de réglage, puis les 43 autres ont été mesurées une
+**Précautions.** L'exemple écrit dans la consigne ne reprend la situation d'aucune question d'évaluation. Les poids ont été choisis sur les 42 questions de réglage, puis les 43 autres ont été mesurées une
 seule fois.
 
 ## 4. Mesures de la recherche
@@ -113,7 +112,7 @@ Mêmes 29 questions, mêmes consignes, mêmes contrôles que l'évaluation préc
   Rang de l'article attendu, avant → après : 2 → 2, 4 → 4, 1 → 3, 2 → 1, 1 → 3. Il reste parmi les documents fournis.
 
 Des règles fixes jugent les réponses : article cité, information attendue, abstention. Les 21 réponses de fond de Gemini ont aussi
-été relues par l'assistant de programmation qui a mené l'essai, sans y trouver de règle fausse. **Aucun juriste ne les a relues.**
+été relues à l'aide d'un assistant IA, sans y trouver de règle fausse. **Aucun juriste ne les a relues.**
 
 ## 6. Coût, temps et confidentialité
 
@@ -162,7 +161,7 @@ uv run python -m evaluation.run retrieval --jeu test   # environ 0,03 $
 uv run python -m evaluation.run answers                # environ 0,30 $ avec LLM=gemini
 ```
 
-Sans `QUERY_REWRITER`, l'application se comporte comme avant.
+Sans `QUERY_REWRITER`, la question est cherchée telle quelle.
 
 ## 9. Les 85 questions de recherche
 
@@ -299,7 +298,7 @@ Rang de l'article attendu parmi les 8 articles rendus. « Absent » : il n'y est
 
 Dans les tableaux qui suivent, ➡️ marque l'article attendu. **Les renvois [1], [2] des réponses ne sont pas les numéros des
 tableaux** : le modèle trie les documents, puis ceux qu'il garde sont renumérotés. Les extraits sont coupés à 200 caractères, le lien
-mène au texte complet. Les réponses d'avant sont dans [evaluation-details.md](evaluation-details.md).
+mène au texte complet. Les réponses d'avant sont dans [29-questions.md](29-questions.md).
 
 ### Question 1
 

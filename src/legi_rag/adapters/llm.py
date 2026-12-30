@@ -15,7 +15,9 @@ from legi_rag.domain.ports import Completion, LanguageModel, ProviderError
 from .http import post_json
 
 _MAX_TOKENS = 4000
+_GEMINI_MAX_TOKENS = 8000  # Gemini compte sa réflexion dans cette limite
 _DEADLINE = 90.0
+_TIMEOUT = httpx.Timeout(60, connect=5)  # une adresse injoignable (IPv6 coupé) ne bloque pas une minute
 
 
 def _complete(text: str, stop_reason: str | None, expected: str, model: str, usage: dict[str, int]) -> Completion:
@@ -60,10 +62,10 @@ class GeminiModel:
         self.name = model
         self._thinking_level = thinking_level
         self._url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        self._client = client or httpx.Client(timeout=60, headers={"x-goog-api-key": api_key})
+        self._client = client or httpx.Client(timeout=_TIMEOUT, headers={"x-goog-api-key": api_key})
 
     def complete(self, system: str, user: str, *, json_output: bool = False) -> Completion:
-        config: dict[str, Any] = {"maxOutputTokens": _MAX_TOKENS, "temperature": 0}
+        config: dict[str, Any] = {"maxOutputTokens": _GEMINI_MAX_TOKENS, "temperature": 0}
         if json_output:
             config["responseMimeType"] = "application/json"
         if self._thinking_level:
